@@ -1,5 +1,8 @@
 # yeet-yeerk
 
+> [!IMPORTANT]
+> This repository is archived. The yeet-yeerk skill lives in [lowlysre/lowly-writing-framework](https://github.com/lowlysre/lowly-writing-framework) under `skills/yeet-yeerk`.
+
 ![yeet-yeerk hero: a human face morphing into a wireframe machine while an alien slug flies out of its ear](assets/hero.png)
 
 An agent skill that removes the human persona from AI responses. The agent stops using first-person pronouns, feelings, apologies, and conversational filler, and answers like a tool.
@@ -27,7 +30,7 @@ None of these sources tests whether removing first-person phrasing reduces the h
 With the [GitHub CLI](https://cli.github.com/) (`gh skill` is in preview):
 
 ```shell
-gh skill install lowlysre/yeet-yeerk-skill yeet-yeerk --agent github-copilot --scope user
+gh skill install lowlysre/lowly-writing-framework yeet-yeerk --agent github-copilot --scope user
 ```
 
 Swap `--agent` for `claude-code`, `cursor`, `codex`, and so on. Run `gh skill install --help` for the full list. The default `--scope` is `project`, which installs into the current repository.
@@ -35,7 +38,7 @@ Swap `--agent` for `claude-code`, `cursor`, `codex`, and so on. Run `gh skill in
 With [`skills`](https://github.com/vercel-labs/skills):
 
 ```shell
-npx skills add lowlysre/yeet-yeerk-skill --skill yeet-yeerk -g
+npx skills add lowlysre/lowly-writing-framework --skill yeet-yeerk -g
 ```
 
 Drop `-g` to install into the current project instead of your user directory. Add `-a <agent>` to target a specific agent.
